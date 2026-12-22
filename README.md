@@ -22,6 +22,9 @@
   <a href="https://github.com/DonTranQuiL/knmi_seismisch/actions">
     <img src="https://img.shields.io/github/actions/workflow/status/DonTranQuiL/knmi_seismisch/hacs.yaml?style=for-the-badge&label=HACS%20VALIDATION&color=5dbb0f" alt="HACS Validation">
   </a>
+  <a href="https://github.com/DonTranQuiL/knmi_seismisch/actions/workflows/codeql.yml">
+    <img src="https://img.shields.io/github/actions/workflow/status/DonTranQuiL/knmi_seismisch/codeql.yml?style=for-the-badge&label=CodeQL" alt="CodeQL">
+  </a>
 
   <!-- Code Quality -->
   <a href="https://github.com/pre-commit/pre-commit">
@@ -165,6 +168,13 @@ content: >-
 
   ```
 <img width="490" height="650" alt="{6AAD05F9-B18C-4ED3-B586-7479398FD3FF}" src="https://github.com/user-attachments/assets/e30aa5f1-96c4-495f-acdc-112d28ce309a" />
+
+
+## 🔒 Beveiliging & Privacy
+
+- **Automatische beveiligingsscans:** Continu gescand bij elke commit, pull request en op een wekelijks schema met [GitHub CodeQL](https://github.com/DonTranQuiL/knmi_seismisch/actions/workflows/codeql.yml) en **Dependabot**-kwetsbaarheidsmeldingen.
+- **Geen telemetrie of tracking:** Deze integratie verzamelt geen gebruiksgegevens en stuurt niets door naar derden — er wordt alleen gecommuniceerd met de ingestelde databron en je lokale Home Assistant-instantie.
+- **Verantwoord melden:** Privé melden van kwetsbaarheden (Private Vulnerability Reporting) is ingeschakeld. Zie [SECURITY.md](https://github.com/DonTranQuiL/knmi_seismisch/security/policy) om een beveiligingsprobleem privé te melden.
 
 [hacs]: https://hacs.xyz
 [hacs_badge]: https://img.shields.io/badge/HACS-Custom-41BDF5.svg?style=for-the-badge
